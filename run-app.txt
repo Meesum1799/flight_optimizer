@@ -1,0 +1,59 @@
+How to Run the Flight Optimizer Web Application
+===============================================
+
+Prerequisites:
+--------------
+- Node.js (version 14 or higher)
+- npm (comes with Node.js)
+
+Setup Instructions:
+-------------------
+
+1. BACKEND SETUP:
+   ---------------
+   cd backend
+   npm install
+   npm start
+   
+   The backend will run on http://localhost:3001
+
+2. FRONTEND SETUP (in a new terminal):
+   ------------------------------------
+   cd frontend
+   npm install
+   npm run dev
+   
+   The frontend will run on http://localhost:3000
+
+3. ACCESS THE APPLICATION:
+   -----------------------
+   Open your web browser and navigate to:
+   http://localhost:3000
+
+Usage Instructions:
+-------------------
+1. Enter your departure city in the "Departure City" field
+2. Enter one or more destination cities (comma-separated) in the "Destination Cities" field
+   Example: "London, Paris, Tokyo"
+3. Click "Find Best Flight"
+4. Wait for the results to load
+5. View the best destination and price per kilometer
+
+Testing:
+--------
+- Try different city combinations
+- Test with major cities for best results
+- The application handles errors gracefully and shows helpful messages
+
+Troubleshooting:
+----------------
+- Ensure both backend and frontend are running
+- Check that ports 3000 and 3001 are available
+- Verify internet connection for API calls
+- Check console for any error messages
+
+Development Notes:
+------------------
+- Backend API endpoint: POST /api/find-best-flight
+- Frontend proxies API calls to backend during development
+- No database required - all data comes from Kiwi APIs
